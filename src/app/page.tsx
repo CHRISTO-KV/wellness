@@ -25,7 +25,7 @@ const testimonials = [
 
 const transformations = [
   [
-    "Riya M.",
+    "Riya M.", // jjj
     "Lost 8kg in 12 weeks",
     "Before: low stamina, irregular meals, and stress snacking.",
     "After: lighter body, consistent workouts, and calmer food choices.",
