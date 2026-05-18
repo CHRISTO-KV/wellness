@@ -18,9 +18,9 @@ const services = [
 
 
 const testimonials = [
-  ["Maya R.", "I reduced stress and lost 8kg in 3 months!", "Before: exhausted evenings. After: calm energy and consistent routines."],
-  ["Arjun K.", "The plan finally fit my work life, not the other way around.", "Before: skipped meals. After: stronger workouts and better sleep."],
-  ["Elena S.", "My anxiety, sleep, and confidence changed within weeks.", "Before: overwhelmed mornings. After: steady rituals and focus."],
+  ["Maya R.", "I reduced stress and lost 8kg in 3 months!", "Before: exhausted evenings. After: calm energy and consistent routines.", "Kochi"],
+  ["Arjun K.", "The plan finally fit my work life, not the other way around.", "Before: skipped meals. After: stronger workouts and better sleep.", "Chennai"],
+  ["Elena S.", "My anxiety, sleep, and confidence changed within weeks.", "Before: overwhelmed mornings. After: steady rituals and focus.", "Pune"],
 ];
 
 const transformations = [
@@ -29,18 +29,21 @@ const transformations = [
     "Lost 8kg in 12 weeks",
     "Before: low stamina, irregular meals, and stress snacking.",
     "After: lighter body, consistent workouts, and calmer food choices.",
+    "Mumbai"
   ],
   [
     "Nikhil S.",
     "Built strength and lost 6kg",
     "Before: long desk hours and no routine.",
     "After: 4 weekly workouts, improved posture, and better sleep.",
+    "Delhi"
   ],
   [
     "Ananya P.",
     "Reduced inches and stress",
     "Before: bloating, anxiety, and poor energy.",
     "After: mindful eating, yoga rhythm, and steady confidence.",
+    "Bangalore"
   ],
 ];
 
@@ -194,13 +197,13 @@ export default function Home() {
           <p>Before and after stories show what consistent, personalized support can unlock.</p>
         </div>
         <div className="testimonialGrid">
-          {testimonials.map(([name, quote, story], index) => (
+          {testimonials.map(([name, quote, story, location], index) => (
             <article className="testimonialCard" key={name}>
               <div className={`clientPhoto client${index + 1}`} aria-hidden="true" />
               <span>5/5 star rating</span>
               <blockquote>&ldquo;{quote}&rdquo;</blockquote>
               <p>{story}</p>
-              <strong>{name}</strong>
+              <strong>{name}, {location}</strong>
             </article>
           ))}
         </div>
@@ -218,7 +221,7 @@ export default function Home() {
           </p>
         </div>
         <div className="transformationGrid">
-          {transformations.map(([name, result, before, after], index) => (
+          {transformations.map(([name, result, before, after, location], index) => (
             <article className="transformationCard" key={name}>
               <div className="beforeAfter">
                 <div className={`progressPhoto beforePhoto progress${index + 1}`}>
@@ -233,7 +236,7 @@ export default function Home() {
                 <h3>{result}</h3>
                 <p>{before}</p>
                 <p>{after}</p>
-                <strong>{name}</strong>
+                <strong>{name}, {location}</strong>
               </div>
             </article>
           ))}
